@@ -32,54 +32,8 @@ const HOME_MESSAGES = [
     height: "118px",
     align: "center"
   },
-  {
-    text: "権威に盲従して\n生きたい！",
-    left: "4.5vw",
-    top: "52vh",
-    width: "54vw",
-    height: "124px",
-    align: "left"
-  },
-  {
-    text: "バスクチーズケーキじゃなくて\nサンセバスチャンチーズケーキ\nってよべ！",
-    left: "3vw",
-    top: "24vh",
-    width: "62vw",
-    height: "150px",
-    align: "left"
-  },
-  {
-    text: "エーーン\n(ノ_<)。・・°",
-    left: "48vw",
-    top: "61vh",
-    width: "54vw",
-    height: "124px",
-    align: "center"
-  },
-  {
-    text: "こんな時間まで\nなにしてるの？",
-    left: "3vw",
-    top: "57vh",
-    width: "54vw",
-    height: "124px",
-    align: "left"
-  },
-  {
-    text: "おはよう！\n早起きしてえら\nいね",
-    left: "4vw",
-    top: "25vh",
-    width: "54vw",
-    height: "124px",
-    align: "left"
-  },
-  {
-    text: "わたしも\nだいすきだよ",
-    left: "18vw",
-    top: "48vh",
-    width: "54vw",
-    height: "122px",
-    align: "center"
-  },
+ 
+
   {
     text: "お誕生日\nおめでとう！\n #^.^#",
     left: "1.5vw",
@@ -96,14 +50,7 @@ const HOME_MESSAGES = [
     height: "124px",
     align: "left"
   },
-  {
-    text: "おやすみ\nいっぱい寝るん\nだぞ",
-    left: "4vw",
-    top: "25vh",
-    width: "54vw",
-    height: "124px",
-    align: "left"
-  },
+  
   {
     text: "",
     linkText: "おくすり",
